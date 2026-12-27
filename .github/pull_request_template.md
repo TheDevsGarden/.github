@@ -143,6 +143,14 @@ You may use one of these, you may use several, it is unlikely you will use all o
 
 <!-- The problem or request behind it, and the result you want. Link the issue if there is one. -->
 
+## Related pull requests
+
+<!-- Full URLs of the pull requests that make up the same feature, such as its backend, frontend or website half. Each one links back here. If this one stands alone, write "None". -->
+
+| Pull request | What it does | Merge order |
+|---|---|---|
+| https://github.com/owner/repo/pull/123 | | Before, after or any order |
+
 ## How it works
 
 <!-- The approach, in a few bullets. Skip what the diff already shows. -->
@@ -189,7 +197,7 @@ sequenceDiagram
 
 ## Before merging
 
-<!-- Migrations, settings, other PRs that must go first, what to check, and how to undo it. -->
+<!-- Migrations, settings, what to check, and how to undo it. -->
 
 ## Tests
 
