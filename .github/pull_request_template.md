@@ -60,7 +60,7 @@ sequenceDiagram
     participant Daemon
     User->>UI: choose command
     UI->>Daemon: send expanded prompt
-    Daemon--&gt;>UI: stream result
+    Daemon--&gt;&gt;UI: stream result
 ```
 
 - Use `diff` when the point is what changes and the surrounding shape already exists. Match the diff shape to the topic.
